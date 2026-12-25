@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Tutty, deux fois sept objets</title>
+<meta name="description" content="Tutty : quatorze emballages et objets en volume animés, dans les dégradés de la charte.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css?v=81ce3007">
+</head>
+<body>
+
+<header id="haut" class="ouverture" data-scene="seuil">
+  <canvas aria-label="Le logo en volume : ses sept V se lèvent un par un, et le ciel passe de la nuit au plein jour"></canvas>
+  <nav id="menu" aria-label="Les familles d’objets"></nav>
+  <div class="mots">
+    <h1>Deux fois sept objets</h1>
+    <p>Le son revient, la couleur aussi. La nuit, c’est le silence. À chaque voix de plus, le dégradé se réchauffe.</p>
+    <label class="vif"><span>Combien de voix ?</span><input id="voix" type="range" min="0" max="7" step="0.01" value="0"></label>
+  </div>
+</header>
+
+<main>
+  <section id="regle">
+    <h2>Huit états, huit ciels</h2>
+    <p>Un V, c’est une voix. Un point, c’est une place vide. Touche une couleur pour l’entendre.</p>
+    <div id="gamme"></div>
+  </section>
+
+  <div id="catalogue"></div>
+
+  <section id="fin">
+    <h2>À vérifier avant de fabriquer</h2>
+    <ul>
+      <li><b>Les dégradés</b> Ils viennent de la planche « Couleurs ». À l’impression, un dégradé peut faire des bandes : il faut une épreuve.</li>
+      <li><b>Les emballages</b> L’orange, le crescendo et la boîte sont à essayer en carton blanc. Leurs jeux et leurs charnières ne sont pas calculés.</li>
+      <li><b>La lampe, l’étui, l’application</b> Ce sont des intentions de design. Rien n’est prévu pour l’électronique.</li>
+      <li><b>Les sept jours</b> C’est une idée de marque. Le programme est à relire avec un audioprothésiste.</li>
+    </ul>
+    <p>Projet d’école, sans lien officiel avec Spotify.</p>
+    <p>L’envie de poser, d’ouvrir, de jouer et d’offrir vient des <a href="https://raouf-hamouda.github.io/tutty-objets/" target="_blank" rel="noopener">objets de Raouf</a>. Le mot « tutti » : <a href="https://www.larousse.fr/dictionnaires/francais/tutti/80329" target="_blank" rel="noopener">Larousse</a>. L’adaptation aux appareils : <a href="https://www.vidal.fr/maladies/nez-gorge-oreilles/presbyacousie-surdite/utilisation.html" target="_blank" rel="noopener">Vidal</a>. Volumes calculés avec <a href="https://threejs.org" target="_blank" rel="noopener">three.js</a>, écriture <a href="https://rsms.me/inter/" target="_blank" rel="noopener">Inter</a>.</p>
+  </section>
+</main>
+
+<div id="barre">
+  <span id="dit" role="status"></span>
+  <button type="button" id="liste" hidden>Copier la liste</button>
+  <button type="button" id="mes" aria-pressed="false" hidden><span id="mes-mot">Mes préférés</span> <b id="nb">0</b></button>
+</div>
+
+<script src="js/three.js?v=81ce3007"></script>
+<script src="js/base.js?v=81ce3007"></script>
+<script src="js/degrades.js?v=81ce3007"></script>
+<script src="js/mot.js?v=81ce3007"></script>
+<script src="js/eclat.js?v=81ce3007"></script>
+<script src="js/ensembles.js?v=81ce3007"></script>
+<script src="js/studio.js?v=81ce3007"></script>
+<script src="js/matieres.js?v=81ce3007"></script>
+<script src="js/volumes.js?v=81ce3007"></script>
+<script src="js/formes3d.js?v=81ce3007"></script>
+<script src="js/objets.js?v=81ce3007"></script>
+<script src="js/pack.js?v=81ce3007"></script>
+<script src="js/appli.js?v=81ce3007"></script>
+<script src="js/regie.js?v=81ce3007"></script>
+<script src="js/scenes.js?v=81ce3007"></script>
+<script src="js/poser.js?v=81ce3007"></script>
+<script src="js/ouvrir.js?v=81ce3007"></script>
+<script src="js/jouer.js?v=81ce3007"></script>
+<script src="js/offrir.js?v=81ce3007"></script>
+<script src="js/voix.js?v=81ce3007"></script>
+<script src="js/catalogue.js?v=81ce3007"></script>
+<script src="js/page.js?v=81ce3007"></script>
+</body>
+</html>
